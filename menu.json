@@ -1,0 +1,75 @@
+
+{
+  "menu": [
+    [
+      {
+        "name": "Tuscan-Grilled Chicken",
+        "description": "Wood-grilled and seasoned with Mr. C's Grill Baste, olive oil and herbs <i>(270 calories)</i>"
+      },
+      {
+        "name": "Chicken Marsala",
+        "description": "Wood-grilled and topped with mushrooms and our Lombardo marsala wine sauce <i>(460 calories)</i>"
+      },
+      {
+        "name": "Pollo Rosa Maria",
+        "description": "Wood-grilled chicken stuffed with fontina cheese and prosciutto, topped with mushrooms and our basil lemon butter sauce <i>(550 calories)</i>"
+      }
+    ],
+    [
+      {
+        "name": "Mezzaluna",
+        "description": "Half-moon ravioli with chicken, ricotta, parmesan, romano cheese and spinach in our tomato cream sauce <i>(700 calories)</i>"
+      },
+      {
+        "name": "Penne Carrabba",
+        "description": "Penne pasta in alfredo sauce with wood-grilled chicken, sautéed mushrooms and peas <i>(2020 calories)</i>"
+      },
+      {
+        "name": "Lobster Ravioli",
+        "description": "Ravioli stuffed with lobster and romano in our white wine cream sauce topped with diced tomatoes <i>(680 calories)</i>"
+      }
+    ],
+    [
+      {
+        "name": "Spaghetti",
+        "description": "Topped with pomodoro sauce <i>(730 calories)</i>, bolognese meat sauce <i>(870 calories)</i> or meatballs <i>(1220 calories)</i>"
+      },
+      {
+        "name": "Grilled Salmon",
+        "description": "Wood-grilled with our signature grill sesasoning <i>(540 calories)</i>"
+      },
+      {
+        "name": "Chicken Bryan",
+        "description": "Wood-grilled and topped with goat cheese, sun-dried tomatoes, basil and our lemon butter sauce <i>(490 calories)</i>"
+      }
+    ],
+    [
+      {
+        "name": "Tuscan-Grilled Sirloin",
+        "description": "7oz wood-grilled sirloin with our Mr. C's Grill Baste, olive oil and herbs. Topped with your choice of our spicy Sicilian butter sauce <i>(100 calories)</i> or marsala sauce <i>(190 calories)</i>. <i>(310 calories)</i>"
+      },
+      {
+        "name": "Pork Chop Marsala*",
+        "description": "Wood-grilled and topped with mushrooms and our Lombardo marsala wine sauce <i>(590 calories)</i>"
+      },
+      {
+        "name": "Tuscan-Grilled Sirloin*",
+        "description": "10oz wood-grilled sirloin with our Mr. C's Grill Baste, olive oil and herbs. Topped with your choice of our spicy Sicilian butter sauce <i>(80 calories)</i> or marsala sauce <i>(180 calories)</i>. <i>(400 calories)</i>"
+      }
+    ],
+    [
+      {
+        "name": "Caesar Salad with Wood-Grilled Chicken",
+        "description": "Wood-grilled chicken served over romain, croutons, parmesan andd romano cheese and caesar dressing <i>(980 calories)</i>"
+      },
+      {
+        "name": "Chicken Parmesan",
+        "description": "Coated with Mama Mandola's breadcrumbs, sautéed and topped with our pomodoro sauce, parmesan, romano and mozzarella cheese <i>(760 calories)</i>"
+      },
+      {
+        "name": "Salmon Capperi*",
+        "description": "Wood-grilled Salmon topped with oven-roasted grape tomatoes, fresh basil, capers and our lemon butter sauce <i>(760 calories)</i>"
+      }
+    ]
+  ]
+}
